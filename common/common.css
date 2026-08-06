@@ -1,0 +1,351 @@
+:root{
+  --dark-blue: #2C3E50;
+  --light-gold: #D4AF37;
+  --burned-red:	#8B0000;
+  --paper-white: #F5F5DC;
+}
+@font-face {
+  font-family: 'caps';
+  src: url('../Fonts/bpg_nino_elite_caps.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'normal';
+  src: url('../Fonts/bpg_nino_elite.otf') format('opentype');
+}
+
+*{
+  box-sizing: border-box;
+}
+
+html{
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+body{
+  font-family: 'normal';
+  margin: 0;
+  background-color: white;
+  color: var(--dark-blue);
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  width: 100%;
+  a{
+    text-decoration: none;
+  }
+}
+h1,strong,caption,header{
+  font-family: "caps";
+}
+.items, .logo, nav, .nav, .nav li {
+    display: flex;
+    align-items: center;
+}
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    border-bottom: solid .5px black;
+    display: flex;
+    background-color: var(--paper-white);
+    height: 80px;
+    width: 100%;
+    z-index: 300;
+    .items{
+        position: relative;
+        height: 80px;
+        width: 80%;
+        justify-content: space-between;
+        margin: auto;
+        .logo{
+            img{
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+            }
+            width: 156px;
+            height: 100%;
+            flex-shrink: 0;
+        }
+        nav{
+            height: 100%;
+        }
+        .nav{
+            list-style: none;
+            gap: 10px;
+            height: 100%;
+            color: var(--dark-blue);
+            margin: 0;
+            padding: 0;
+            li{
+                height: 100%;
+                padding: 0px 5px;
+                transition: .3s;
+                font-weight: bolder;
+                cursor: pointer;
+                &:hover{
+                    background-color: #dedec6;
+                 }
+            }
+            li.current{
+                background-color: var(--light-gold);
+            }
+            a{
+                text-decoration: none;
+                font-size: 20px;
+                font-weight: bolder;
+                color: var(--dark-blue);
+                display: block;
+                padding: 25px;
+            }
+            a:focus-visible{
+                outline: 2px solid var(--dark-blue);
+                outline-offset: -4px;
+            }
+            .dropdown{
+                position: relative;
+                .caret{
+                    display: inline-block;
+                    width: 0;
+                    height: 0;
+                    margin-left: 8px;
+                    vertical-align: middle;
+                    border-left: 5px solid transparent;
+                    border-right: 5px solid transparent;
+                    border-top: 6px solid currentColor;
+                    transition: transform .25s ease;
+                }
+                > a[aria-expanded="true"] .caret{
+                    transform: rotate(180deg);
+                }
+                &:hover > a .caret{
+                    transform: rotate(180deg);
+                }
+                .hide{
+                    display: none;
+                    position: absolute;
+                    top: 100%;
+                    left: 0;
+                    background: #f0f0f0;
+                    padding: 10px;
+                    border: 1px solid #ccc;
+                    list-style: none;
+                    margin: 0;
+                }
+                &:hover > .hide {
+                    display: block;
+                }
+            }
+        }
+    }
+}
+
+/* ენის გადამრთველი — ახლა ჩამონათვლის (ul.nav) ბოლო ელემენტია, ისე რომ */
+/* დესკტოპზე ნავიგაციის სიის ბოლოში ზის, ხოლო მობილურზე ბურგერ-მენიუს */
+/* ამოსული პანელის ბოლოში, დანარჩენი პუნქტების პროპორციულად */
+/* Language switcher — now the last item of the ul.nav list, so on desktop */
+/* it sits at the end of the nav row, and on mobile at the bottom of the */
+/* slide-out burger panel, proportional to the other menu items */
+header .items .nav li.lang-switch{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 100%;
+    padding: 0 14px;
+    cursor: default;
+}
+header .items .nav li.lang-switch:hover{
+    background-color: transparent;
+}
+.lang-btn{
+    border: 1px solid var(--dark-blue);
+    background: none;
+    cursor: pointer;
+    font-family: 'caps';
+    font-size: 13px;
+    font-weight: bolder;
+    letter-spacing: .5px;
+    color: var(--dark-blue);
+    padding: 6px 12px;
+    border-radius: 14px;
+    transition: background-color .2s ease, color .2s ease;
+}
+.lang-btn.active{
+    background-color: var(--light-gold);
+    border-color: var(--light-gold);
+}
+.lang-btn:hover{
+    background-color: rgba(212,175,55,.35);
+}
+.lang-btn:focus-visible{
+    outline: 2px solid var(--dark-blue);
+    outline-offset: 2px;
+}
+
+/* ჰამბურგერის ღილაკი — ნაგულისხმევად დამალულია, ჩანს მხოლოდ ვიწრო ეკრანზე */
+.menu-toggle{
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    width: 40px;
+    height: 40px;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    flex-shrink: 0;
+    z-index: 310;
+    span{
+        display: block;
+        width: 26px;
+        height: 3px;
+        border-radius: 3px;
+        background-color: var(--dark-blue);
+        transition: transform .3s ease, opacity .3s ease;
+    }
+    &.active span:nth-child(1){
+        transform: translateY(9px) rotate(45deg);
+    }
+    &.active span:nth-child(2){
+        opacity: 0;
+    }
+    &.active span:nth-child(3){
+        transform: translateY(-9px) rotate(-45deg);
+    }
+    &:focus-visible{
+        outline: 2px solid var(--dark-blue);
+        outline-offset: 3px;
+    }
+}
+
+.overlay{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(44, 62, 80, .55);
+    opacity: 0;
+    transition: opacity .3s ease;
+    z-index: 150;
+}
+.overlay.active{
+    display: block;
+    opacity: 1;
+}
+
+.hidden{
+  height: 80px;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 50px;
+    background-color: var(--dark-blue);
+    color: var(--paper-white);
+    text-align: center;
+    padding: 20px;
+    img{
+        width: 50px;
+        height: 50px;
+        cursor: pointer;
+    }
+    p{
+        margin: 0;
+    }
+}
+
+/* ===================== მობილურზე/ტაბლეტზე მორგება ===================== */
+@media (max-width: 860px){
+    header .items{
+        width: 90%;
+    }
+    .menu-toggle{
+        display: flex;
+    }
+    header .items nav{
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 280px;
+        max-width: 82%;
+        height: 100%;
+        background-color: var(--paper-white);
+        flex-direction: column;
+        align-items: stretch;
+        padding-top: 100px;
+        box-shadow: -6px 0 24px rgba(0,0,0,.25);
+        transition: right .35s ease;
+        z-index: 200;
+        overflow-y: auto;
+    }
+    header .items nav.active{
+        right: 0;
+    }
+    .nav{
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        gap: 0;
+        align-items: stretch;
+    }
+    .nav li{
+        height: auto;
+        width: 100%;
+        padding: 0;
+    }
+    .nav li.current{
+        background-color: rgba(212,175,55,.35);
+    }
+    .nav a{
+        padding: 16px 30px;
+        font-size: 18px;
+    }
+    .nav li.lang-switch{
+        justify-content: center;
+        padding: 18px 30px;
+        gap: 12px;
+        border-top: 1px solid rgba(44,62,80,.15);
+        margin-top: 8px;
+    }
+    .lang-btn{
+        font-size: 15px;
+        padding: 8px 18px;
+    }
+    .dropdown .hide{
+        position: static;
+        display: none;
+        background: rgba(44,62,80,.06);
+        border: none;
+        box-shadow: none;
+        padding: 0;
+        margin: 0;
+    }
+    .dropdown:hover > .hide{
+        display: none;
+    }
+    .dropdown.open > .hide{
+        display: block;
+    }
+    .dropdown.open .hide a{
+        padding-left: 45px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 420px){
+    header .items nav{
+        width: 100%;
+        max-width: 100%;
+    }
+    .logo{
+        width: 120px !important;
+    }
+}

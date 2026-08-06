@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="comparison.metaTitle">შედარება</title>
+    <meta name="description" content="ინგლისისა და საფრანგეთის რევოლუციების შედარება — მსგავსებები, განსხვავებები და დასკვნა ცხრილის სახით." data-i18n-attr="content:comparison.metaDescription">
+    <link rel="icon" type="image/png" href="home_img/logo/favicon.png">
+    <link rel="stylesheet" href="article/article.css">
+    <link rel="stylesheet" href="common/common.css">
+</head>
+<body>
+<header>
+        <div class="items">
+            <div class="logo">
+                <a href="index.html"><img src="home_img/logo/web-logo-png.png" alt="საიტის ლოგო" data-i18n-attr="alt:common.logoAlt"></a>
+            </div>
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="მენიუს გახსნა" data-i18n-attr="aria-label:common.menuToggleAria" aria-expanded="false" aria-controls="site-nav">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="site-nav">
+                <ul class="nav">
+                    <li><a href="index.html" data-i18n="common.navHome">მთავარი</a></li>
+                    <li class="dropdown"><a href="#" aria-haspopup="true" aria-expanded="false"><span data-i18n="common.navRevolutions">რევოლუციები</span><span class="caret" aria-hidden="true"></span></a>
+                        <ul class="hide">
+                            <li><a href="england.html" data-i18n="common.navEngland">ინგლისის რევოლუცია</a></li>
+                            <li><a href="france.html" data-i18n="common.navFrance">საფრანგეთის რევოლუცია</a></li>
+                        </ul>
+                    </li>
+                    <li class="current"><a href="comparison.html" data-i18n="common.navComparison">შედარება</a></li>
+                    <li><a href="game.html" data-i18n="common.navGame">ქვიზი/თამაში</a></li>
+                    <li><a href="sources.html" data-i18n="common.navSources">წყაროები</a></li>
+                    <li class="lang-switch" role="group" data-i18n-attr="aria-label:common.langSwitchAria" aria-label="ენის არჩევა">
+                        <button type="button" class="lang-btn" data-lang="ka">ქარ</button>
+                        <button type="button" class="lang-btn" data-lang="en">ENG</button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="overlay" id="overlay"></div>
+    <div class="hidden"></div>
+    <main>
+        <h1 data-i18n="comparison.h1">ინგლისისა და საფრანგეთის რევოლუციის შედარება</h1>
+        <div class="item">
+            <div class="text">
+                <p data-i18n="comparison.intro">ინგლისისა და საფრანგეთის რევოლუციები ერთმანეთისგან დროითა და მოვლენათა განვითარებით განსხვავდებიან, თუმცა ორივეს საერთო მიზანი ჰქონდა — თვითმპყრობელი მმართველობის დასრულება, ახალი პოლიტიკური სისტემის ჩამოყალიბება და თითოულ სახელმწიფოში მოსახლეობის უფლებრივი მდგომარეობის გაუმჯობესება.</p>
+                <p data-i18n="comparison.similaritiesHeading"><strong>მსგავსებები:</strong></p>
+                <ul>
+                    <li data-i18n="comparison.sim1"><strong>აბსოლუტიზმის წინააღმდეგ ბრძოლა:</strong> ორივე რევოლუცია მიმართული იყო მეფის უპირობო ძალაუფლების წინააღმდეგ.</li>
+                    <li data-i18n="comparison.sim2"><strong>პოლიტიკური ცვლილებები:</strong> ორივე ქვეყანაში მონარქია დროებით გაუქმდა და რესპუბლიკური მმართველობა დამკვიდრდა.</li>
+                    <li data-i18n="comparison.sim3"><strong>საჯარო დასჯები:</strong> ორივე რევოლუციის დროს მეფეები (ჩარლზ I და ლუი XVI) სიკვდილით დასაჯეს.</li>
+                    <li data-i18n="comparison.sim4"><strong>ახალი იდეების გავრცელება:</strong> განმანათლებლობის იდეებმა დიდი გავლენა მოახდინა ორივე მოძრაობაზე.</li>
+                    <li data-i18n="comparison.sim5"><strong>სამართლებრივი დოკუმენტების შექმნა:</strong> "<a target="_blank" href="https://ka.wikipedia.org/wiki/%E1%83%A3%E1%83%A4%E1%83%9A%E1%83%94%E1%83%91%E1%83%90%E1%83%97%E1%83%90_%E1%83%91%E1%83%98%E1%83%9A%E1%83%98_1689">ბილი უფლებათა შესახებ</a>", "<a target="_blank" href="https://ka.wikipedia.org/wiki/%E1%83%B0%E1%83%90%E1%83%91%E1%83%94%E1%83%90%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%A0%E1%83%9E%E1%83%A3%E1%83%A1_%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98_(1679)">ჰაბეას კორპუსის აქტი</a>", "<a target="_blank" href="https://ka.wikipedia.org/wiki/%E1%83%90%E1%83%93%E1%83%90%E1%83%9B%E1%83%98%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1%E1%83%90_%E1%83%93%E1%83%90_%E1%83%9B%E1%83%9D%E1%83%A5%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%98%E1%83%A1_%E1%83%A3%E1%83%A4%E1%83%9A%E1%83%94%E1%83%91%E1%83%90%E1%83%97%E1%83%90_%E1%83%93%E1%83%94%E1%83%99%E1%83%9A%E1%83%90%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%90">ადამიანისა და მოქალაქის უფლებათა დეკლარაცია</a>".</li>
+                </ul>
+                <div class="table-scroll">
+                <table>
+                    <caption data-i18n="comparison.tableCaption">განსხვავებები:</caption>
+                    <thead>
+                        <tr>
+                            <th><strong data-i18n="comparison.thAspect">საკითხი</strong></th>
+                            <th><strong data-i18n="comparison.thEngland">ინგლისის რევოლუცია</strong></th>
+                            <th><strong data-i18n="comparison.thFrance">საფრანგეთის რევოლუცია</strong></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-i18n="comparison.rowTimeLabel">დრო</td>
+                            <td>1642–1689</td>
+                            <td>1789–1799</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="comparison.rowOutcomeLabel">შედეგი</td>
+                            <td data-i18n="comparison.rowOutcomeEng">კონსტიტუციური მონარქიის შექმნა</td>
+                            <td data-i18n="comparison.rowOutcomeFra">რესპუბლიკის გამოცხადება და ნაპოლეონის ხელისუფლება</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="comparison.rowLeaderLabel">ძირითადი ლიდერი</td>
+                            <td data-i18n="comparison.rowLeaderEng">ოლივერ კრომველი</td>
+                            <td data-i18n="comparison.rowLeaderFra">რობესპიერი, მოგვიანებით ნაპოლეონი</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="comparison.rowEconLabel">ეკონომიკური მიზეზები</td>
+                            <td data-i18n="comparison.rowEconEng">ნაკლებად იყო ეკონომიკაზე ორიენტირებული</td>
+                            <td data-i18n="comparison.rowEconFra">სიღარიბე, გადასახადების სიმძიმე</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="comparison.rowReligionLabel">რელიგიური როლი</td>
+                            <td data-i18n="comparison.rowReligionEng">დიდი მნიშვნელობა ჰქონდა</td>
+                            <td data-i18n="comparison.rowReligionFra">ნაკლები რელიგიური გავლენა</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="comparison.rowPublicLabel">საზოგადოების ჩართულობა</td>
+                            <td data-i18n="comparison.rowPublicEng">ძირითადად ელიტა და სამხედროები</td>
+                            <td data-i18n="comparison.rowPublicFra">მასობრივი მოძრაობა, გლეხობა, ბურჟუაზია</td>
+                        </tr>
+                    </tbody>
+                </table>
+                </div>
+                <p data-i18n="comparison.conclusion"><strong>დასკვნა:</strong>
+                    მიუხედავად იმისა, რომ ორივე რევოლუციამ ერთგვარი პროტესტი გამოხატა სამეფო ძალაუფლების წინააღმდეგ, მათი შედეგები განსხვავებული იყო. ინგლისში მმართველობა უფრო სტაბილურად გადავიდა პარლამენტზე, ხოლო საფრანგეთში რევოლუციამ გზა გაუხსნა პოლიტიკური ქაოსისა და საბოლოოდ ნაპოლეონის იმპერიის ჩამოყალიბებას, თუმცა ორივე რევოლუციამ საფუძველი ჩაუყარა ადამიანის იმ უფლებების განმტკიცებას სამართლებრივად როგორებიცაა: სიცოცხლის უფლება, უდანაშაულობის პრეზუმფცია, რწმენის და სიტყვის თავისუფლება, კერძო საკუთრების ქონის უფლება და კანონის უზენაესობა.</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <img src="home_img/logo/small_logo_Revolution_PNG.png" alt="">
+        <p data-i18n="common.footer">© 2025 — შექმნილია <strong>დავით ჭეიშვილის</strong> მიერ</p>
+    </footer>
+    <script src="i18n/translations.js"></script>
+    <script src="i18n/lang.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

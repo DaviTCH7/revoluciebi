@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="index.metaTitle">ინგლისისა და საფრანგეთის რევოლუცია</title>
+    <meta name="description" content="საგანმანათლებლო საიტი ინგლისისა და საფრანგეთის რევოლუციების შესახებ — მიზეზები, მიმდინარეობა, შედეგები, შედარება, წყაროები და ქვიზი." data-i18n-attr="content:index.metaDescription">
+    <link rel="icon" type="image/png" href="home_img/logo/favicon.png">
+    <link rel="stylesheet" href="css_home/home.css">
+    <link rel="stylesheet" href="common/common.css">
+</head>
+<body>
+    <header>
+        <div class="items">
+            <div class="logo">
+                <a href="index.html"><img src="home_img/logo/web-logo-png.png" alt="საიტის ლოგო" data-i18n-attr="alt:common.logoAlt"></a>
+            </div>
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="მენიუს გახსნა" data-i18n-attr="aria-label:common.menuToggleAria" aria-expanded="false" aria-controls="site-nav">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="site-nav">
+                <ul class="nav">
+                    <li class="current"><a href="index.html" data-i18n="common.navHome">მთავარი</a></li>
+                    <li class="dropdown"><a href="#" aria-haspopup="true" aria-expanded="false"><span data-i18n="common.navRevolutions">რევოლუციები</span><span class="caret" aria-hidden="true"></span></a>
+                        <ul class="hide">
+                            <li><a href="england.html" data-i18n="common.navEngland">ინგლისის რევოლუცია</a></li>
+                            <li><a href="france.html" data-i18n="common.navFrance">საფრანგეთის რევოლუცია</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="comparison.html" data-i18n="common.navComparison">შედარება</a></li>
+                    <li><a href="game.html" data-i18n="common.navGame">ქვიზი/თამაში</a></li>
+                    <li><a href="sources.html" data-i18n="common.navSources">წყაროები</a></li>
+                    <li class="lang-switch" role="group" data-i18n-attr="aria-label:common.langSwitchAria" aria-label="ენის არჩევა">
+                        <button type="button" class="lang-btn" data-lang="ka">ქარ</button>
+                        <button type="button" class="lang-btn" data-lang="en">ENG</button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="overlay" id="overlay"></div>
+    <div class="hidden"></div>
+    <main>
+        <section class="hero">
+            <h1 data-i18n="index.heroTitle">ინგლისისა და საფრანგეთის რევოლუციები</h1>
+            <p class="normal" data-i18n="index.heroSubtitle">აღმოაჩინე როგორ შეიცვალა მსოფლიო ორი დიდი რევოლუციის გავლენით</p>
+            <a href="#start"><button><strong data-i18n="index.heroButton">დაიწყე კითხვა</strong></button></a>
+        </section>
+        <section class="topics">
+            <div class="container">
+                <h2 id="start"><strong data-i18n="index.topicsHeading">აირჩიეთ თემა</strong></h2>
+                <div class="cards">
+                    <div class="card">
+                        <p class="card_title"><strong data-i18n="index.card1Title">ინგლისის რევოლუცია</strong></p>
+                        <p data-i18n="index.card1Text">გაიგე როგორი იყო XVII საუკუნის ბრძოლა აბსოლუტიზმის წინააღმდეგ.</p>
+                        <a href="england.html"><strong data-i18n="index.cardLink">ვრცლად</strong></a>
+                    </div>
+                    <div class="card">
+                        <p class="card_title"><strong data-i18n="index.card2Title">საფრანგეთის რევოლუცია</strong></p>
+                        <p data-i18n="index.card2Text">გაიგე როგორ დაინგრა ძველი წყობა და გაჩნდა ახალი საფრანგეთი.</p>
+                        <a href="france.html"><strong data-i18n="index.cardLink">ვრცლად</strong></a>
+                    </div>
+                    <div class="card">
+                        <p class="card_title"><strong data-i18n="index.card3Title">შედარება</strong></p>
+                        <p class="normal" data-i18n="index.card3Text">აღმოაჩინე მსგავსება და განსხვავება ორ უდიდეს რევოლუციებს შორის.</p>
+                        <a href="comparison.html"><strong data-i18n="index.cardLink">ვრცლად</strong></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="facts">
+            <div class="center">
+                <h2 data-i18n="index.factsHeading">ცოტა საინტერესო</h2>
+                <ul>
+                    <li data-i18n="index.fact1">ჩარლზ I პირველი ინგლისელი მეფეა, ვინც საჯაროდ დასაჯეს.</li>
+                    <li data-i18n="index.fact2">ფრანგული რევოლუციის დროს ბასტილიის ციხის აღება რევოლუციის სიმბოლო გახდა.</li>
+                    <li data-i18n="index.fact3">რევოლუციებმა გავლენა მოახდინა მთელ ევროპაზე და გააღრმავა დემოკრატიის იდეა.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer>
+            <img src="home_img/logo/small_logo_Revolution_PNG.png" alt="">
+            <p data-i18n="common.footer">© 2025 — შექმნილია <strong>დავით ჭეიშვილის</strong> მიერ</p>
+    </footer>
+    <script src="i18n/translations.js"></script>
+    <script src="i18n/lang.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
