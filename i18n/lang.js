@@ -4,12 +4,16 @@
   const STORAGE_KEY = 'siteLang';
   const DEFAULT_LANG = 'ka';
 
+  let sessionLang;
   function getLang() {
+    if(sessionLang)return sessionLang;
+    try{
     const stored = localStorage.getItem(STORAGE_KEY);
-    return stored === 'en' || stored === 'ka' ? stored : DEFAULT_LANG;
+    return stored === 'en' || stored === 'ka' ? stored : DEFAULT_LANG;}catch{return DEFAULT_LANG;}
   }
 
   function setLang(lang) {
+    sessionLang=lang;
     try {
       localStorage.setItem(STORAGE_KEY, lang);
     } catch (e) {

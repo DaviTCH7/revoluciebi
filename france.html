@@ -6,14 +6,14 @@
     <title data-i18n="france.metaTitle">საფრანგეთის რევოლუცია</title>
     <meta name="description" content="საფრანგეთის რევოლუციის (1789–1799) მიზეზები, მიმდინარეობა და შედეგები — ბასტილიის აღებიდან რესპუბლიკამდე." data-i18n-attr="content:france.metaDescription">
     <link rel="icon" type="image/png" href="home_img/logo/favicon.png">
-    <link rel="stylesheet" href="article/article.css">
-    <link rel="stylesheet" href="common/common.css">
-</head>
-<body>
+    
+    
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="shared.css"><link rel="stylesheet" href="davitch7-credit.css"></head>
+<body class="france"><a class="skip" href="#main">შინაარსზე გადასვლა</a>
     <header>
         <div class="items">
             <div class="logo">
-                <a href="index.html"><img src="home_img/logo/web-logo-png.png" alt="საიტის ლოგო" data-i18n-attr="alt:common.logoAlt"></a>
+                <a href="index.html"><img width="450" height="150" src="home_img/logo/web-logo-png.png" alt="საიტის ლოგო" data-i18n-attr="alt:common.logoAlt"></a>
             </div>
             <button type="button" class="menu-toggle" id="menu-toggle" aria-label="მენიუს გახსნა" data-i18n-attr="aria-label:common.menuToggleAria" aria-expanded="false" aria-controls="site-nav">
                 <span></span><span></span><span></span>
@@ -21,8 +21,8 @@
             <nav id="site-nav">
                 <ul class="nav">
                     <li><a href="index.html" data-i18n="common.navHome">მთავარი</a></li>
-                    <li class="dropdown"><a href="#" aria-haspopup="true" aria-expanded="false"><span data-i18n="common.navRevolutions">რევოლუციები</span><span class="caret" aria-hidden="true"></span></a>
-                        <ul class="hide">
+                    <li class="dropdown"><a href="england.html" aria-controls="chapters" aria-expanded="false"><span data-i18n="common.navRevolutions">რევოლუციები</span><span class="caret" aria-hidden="true"></span></a>
+                        <ul id="chapters" class="hide">
                             <li><a href="england.html" data-i18n="common.navEngland">ინგლისის რევოლუცია</a></li>
                             <li class="current"><a href="france.html" data-i18n="common.navFrance">საფრანგეთის რევოლუცია</a></li>
                         </ul>
@@ -30,17 +30,17 @@
                     <li><a href="comparison.html" data-i18n="common.navComparison">შედარება</a></li>
                     <li><a href="game.html" data-i18n="common.navGame">ქვიზი/თამაში</a></li>
                     <li><a href="sources.html" data-i18n="common.navSources">წყაროები</a></li>
-                    <li class="lang-switch" role="group" data-i18n-attr="aria-label:common.langSwitchAria" aria-label="ენის არჩევა">
+                    <li><div class="lang-switch" role="group" data-i18n-attr="aria-label:common.langSwitchAria" aria-label="ენის არჩევა">
                         <button type="button" class="lang-btn" data-lang="ka">ქარ</button>
                         <button type="button" class="lang-btn" data-lang="en">ENG</button>
-                    </li>
+                    </div></li>
                 </ul>
             </nav>
         </div>
     </header>
     <div class="overlay" id="overlay"></div>
     <div class="hidden"></div>
-    <main>
+    <main id="main" tabindex="-1">
         <h1 class="caps" data-i18n="france.h1">საფრანგეთის რევოლუცია (1789–1799)</h1>
         <div class="item">
             <div class="text">
@@ -66,7 +66,7 @@
                 </ul>
                 <div class="pics">
                     <figure>
-                        <img class="safrangetis_revolucia" src="home_img/img/safrangetis_revolucia.jpg" alt="ბასტილიის ციხის შტურმის გამოსახულება, 1789 წლის 14 ივლისი" data-i18n-attr="alt:france.figureAlt">
+                        <img width="1450" height="1102" loading="lazy" data-full="img/bastille.webp" data-credit="Jean-Pierre Houël · 1789 · Public domain" data-source="https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg" class="safrangetis_revolucia" src="img/bastille.webp" alt="ბასტილიის ციხის შტურმის გამოსახულება, 1789 წლის 14 ივლისი" data-i18n-attr="alt:france.figureAlt">
                         <figcaption data-i18n="france.figureCaption">ბასტილიის აღება, 14 ივლისი, 1789</figcaption>
                     </figure>
                 </div>
@@ -74,8 +74,8 @@
         </div>
     </main>
     <footer>
-        <img src="home_img/logo/small_logo_Revolution_PNG.png" alt="">
-        <p data-i18n="common.footer">© 2025 — შექმნილია <strong>დავით ჭეიშვილის</strong> მიერ</p>
+        <img width="400" height="400" src="home_img/logo/small_logo_Revolution_PNG.png" alt="">
+        <div>© 2025 · <a class="d7-mark" href="https://davitch7.pages.dev/" target="_blank" rel="noopener noreferrer" lang="en" aria-label="Website by David Tcheishvili" title="Website by David Tcheishvili"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" d="M3 5H13V6H14V7H15V11H14V13H12V14H13V16H10V14H6V16H3V14H4V13H2V12H1V8H2V6H3Z M4 8V12H12V8Z"/><path fill="#e4c790" d="M5 0H12V2H11V3H10V4H9V6H7V4H8V3H9V2H5Z"/><path d="M5 9h2v2H5z"/><path class="d7-eye" d="M9 9h2v2H9z"/></svg>davitch7_</a></div>
     </footer>
     <script src="i18n/translations.js"></script>
     <script src="i18n/lang.js"></script>

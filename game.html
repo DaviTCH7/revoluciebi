@@ -6,14 +6,14 @@
     <title data-i18n="game.metaTitle">ქვიზი/თამაში</title>
     <meta name="description" content="შეამოწმე შენი ცოდნა ინგლისისა და საფრანგეთის რევოლუციების შესახებ ხუთკითხვიან ქვიზში." data-i18n-attr="content:game.metaDescription">
     <link rel="icon" type="image/png" href="home_img/logo/favicon.png">
-    <link rel="stylesheet" href="common/common.css">
-    <link rel="stylesheet" href="game/game.css">
-</head>
-<body id="start">
+    
+    
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="shared.css"><link rel="stylesheet" href="davitch7-credit.css"></head>
+<body class="game" id="start"><a class="skip" href="#main">შინაარსზე გადასვლა</a>
     <header>
         <div class="items">
             <div class="logo">
-                <a href="index.html"><img src="home_img/logo/web-logo-png.png" alt="საიტის ლოგო" data-i18n-attr="alt:common.logoAlt"></a>
+                <a href="index.html"><img width="450" height="150" src="home_img/logo/web-logo-png.png" alt="საიტის ლოგო" data-i18n-attr="alt:common.logoAlt"></a>
             </div>
             <button type="button" class="menu-toggle" id="menu-toggle" aria-label="მენიუს გახსნა" data-i18n-attr="aria-label:common.menuToggleAria" aria-expanded="false" aria-controls="site-nav">
                 <span></span><span></span><span></span>
@@ -21,8 +21,8 @@
             <nav id="site-nav">
                 <ul class="nav">
                     <li><a href="index.html" data-i18n="common.navHome">მთავარი</a></li>
-                    <li class="dropdown"><a href="#" aria-haspopup="true" aria-expanded="false"><span data-i18n="common.navRevolutions">რევოლუციები</span><span class="caret" aria-hidden="true"></span></a>
-                        <ul class="hide">
+                    <li class="dropdown"><a href="england.html" aria-controls="chapters" aria-expanded="false"><span data-i18n="common.navRevolutions">რევოლუციები</span><span class="caret" aria-hidden="true"></span></a>
+                        <ul id="chapters" class="hide">
                             <li><a href="england.html" data-i18n="common.navEngland">ინგლისის რევოლუცია</a></li>
                             <li><a href="france.html" data-i18n="common.navFrance">საფრანგეთის რევოლუცია</a></li>
                         </ul>
@@ -30,10 +30,10 @@
                     <li><a href="comparison.html" data-i18n="common.navComparison">შედარება</a></li>
                     <li class="current"><a href="game.html" data-i18n="common.navGame">ქვიზი/თამაში</a></li>
                     <li><a href="sources.html" data-i18n="common.navSources">წყაროები</a></li>
-                    <li class="lang-switch" role="group" data-i18n-attr="aria-label:common.langSwitchAria" aria-label="ენის არჩევა">
+                    <li><div class="lang-switch" role="group" data-i18n-attr="aria-label:common.langSwitchAria" aria-label="ენის არჩევა">
                         <button type="button" class="lang-btn" data-lang="ka">ქარ</button>
                         <button type="button" class="lang-btn" data-lang="en">ENG</button>
-                    </li>
+                    </div></li>
                 </ul>
             </nav>
         </div>
@@ -41,13 +41,12 @@
     <div class="overlay" id="overlay"></div>
     <div class="hidden"></div>
 
-    <main>
+    <main id="main" tabindex="-1">
       <h1 data-i18n="game.h1">რამდენად კარგად იცნობ რევოლუციებს?</h1>
 
       <form id="quizForm">
 
-        <div class="question">
-          <h1 data-i18n="game.q1">1. რომელი მეფე დასაჯეს ინგლისის რევოლუციის დროს?</h1>
+        <div class="question" role="group" aria-labelledby="label1"><h2 id="label1" data-i18n="game.q1">1. რომელი მეფე დასაჯეს ინგლისის რევოლუციის დროს?</h2>
           <div class="answers">
             <label><input type="radio" name="q1" value="0"> <span data-i18n="game.q1a1">ლუი XVI</span></label>
             <label><input type="radio" name="q1" value="1"> <span data-i18n="game.q1a2">ჩარლზ I</span></label>
@@ -55,8 +54,7 @@
           </div>
         </div>
 
-        <div class="question">
-          <h1 data-i18n="game.q2">2. რომელი წელი ითვლება საფრანგეთის რევოლუციის დაწყებად?</h1>
+        <div class="question" role="group" aria-labelledby="label2"><h2 id="label2" data-i18n="game.q2">2. რომელი წელი ითვლება საფრანგეთის რევოლუციის დაწყებად?</h2>
           <div class="answers">
             <label><input type="radio" name="q2" value="0"> 1776</label>
             <label><input type="radio" name="q2" value="1"> 1789</label>
@@ -64,8 +62,7 @@
           </div>
         </div>
 
-        <div class="question">
-          <h1 data-i18n="game.q3">3. რა იყო ბასტილიის ციხე?</h1>
+        <div class="question" role="group" aria-labelledby="label3"><h2 id="label3" data-i18n="game.q3">3. რა იყო ბასტილიის ციხე?</h2>
           <div class="answers">
             <label><input type="radio" name="q3" value="0"> <span data-i18n="game.q3a1">სამეფო სასახლე</span></label>
             <label><input type="radio" name="q3" value="0"> <span data-i18n="game.q3a2">საგადასახადო ოფისი</span></label>
@@ -73,8 +70,7 @@
           </div>
         </div>
 
-        <div class="question">
-          <h1 data-i18n="game.q4">4. ვინ იყო ოლივერ კრომველი?</h1>
+        <div class="question" role="group" aria-labelledby="label4"><h2 id="label4" data-i18n="game.q4">4. ვინ იყო ოლივერ კრომველი?</h2>
           <div class="answers">
             <label><input type="radio" name="q4" value="0"> <span data-i18n="game.q4a1">მეფე</span></label>
             <label><input type="radio" name="q4" value="1"> <span data-i18n="game.q4a2">რევოლუციის ლიდერი</span></label>
@@ -82,8 +78,7 @@
           </div>
         </div>
 
-        <div class="question">
-          <h1 data-i18n="game.q5">5. რა იყო ფრანგული რევოლუციის მთავარი ლოზუნგი?</h1>
+        <div class="question" role="group" aria-labelledby="label5"><h2 id="label5" data-i18n="game.q5">5. რა იყო ფრანგული რევოლუციის მთავარი ლოზუნგი?</h2>
           <div class="answers">
             <label><input type="radio" name="q5" value="0"> <span data-i18n="game.q5a1">ღმერთი და მეფე</span></label>
             <label><input type="radio" name="q5" value="1"> <span data-i18n="game.q5a2">თავისუფლება, თანასწორობა, ძმობა</span></label>
@@ -92,7 +87,7 @@
         </div>
 
         <button type="button" id="submitBtn" data-i18n="game.submitBtn">შეფასება</button>
-        <div id="result"></div>
+        <div id="result" role="status" tabindex="-1"></div>
         <div class="score-bar"><div class="score-fill" id="scoreBar"></div></div>
 
       </form>
@@ -101,8 +96,8 @@
     <a class="up" href="#start"><span>&#10094;</span><span class="label" data-i18n="game.topLabel">ზემოთ</span></a>
 
     <footer>
-        <img src="home_img/logo/small_logo_Revolution_PNG.png" alt="">
-        <p data-i18n="common.footer">© 2025 — შექმნილია <strong>დავით ჭეიშვილის</strong> მიერ</p>
+        <img width="400" height="400" src="home_img/logo/small_logo_Revolution_PNG.png" alt="">
+        <div>© 2025 · <a class="d7-mark" href="https://davitch7.pages.dev/" target="_blank" rel="noopener noreferrer" lang="en" aria-label="Website by David Tcheishvili" title="Website by David Tcheishvili"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" d="M3 5H13V6H14V7H15V11H14V13H12V14H13V16H10V14H6V16H3V14H4V13H2V12H1V8H2V6H3Z M4 8V12H12V8Z"/><path fill="#e4c790" d="M5 0H12V2H11V3H10V4H9V6H7V4H8V3H9V2H5Z"/><path d="M5 9h2v2H5z"/><path class="d7-eye" d="M9 9h2v2H9z"/></svg>davitch7_</a></div>
     </footer>
 
     <script src="i18n/translations.js"></script>
